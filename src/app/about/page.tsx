@@ -83,38 +83,53 @@ export default function AboutPage() {
   return (
     <main className="bg-background text-foreground">
       <PageHeader
-        badge="About AITC"
-        title="Connecting Educators Worldwide Around Responsible AI"
-        description="AI Teachers Community (AITC) is a global platform built to help teachers, lecturers, and education leaders understand, evaluate, and apply artificial intelligence thoughtfully."
+        badge="Urgent Concern"
+        title="Unpaid Salaries of AI Teachers in Karnataka's Selected Government Schools"
+        description="AI Teachers in selected government schools in Karnataka have not received their salaries since August. As a result, they are struggling to meet their daily expenses, while their issues are being intentionally ignored by officials."
       />
 
-      {/* MISSION & VISION */}
+      {/* ABOUT AITC: MISSION & VISION */}
       <section className="section-padding">
-        <div className="container grid gap-8 lg:grid-cols-2">
-          <div className="card p-8 sm:p-10">
-            <span className="section-label">Our Mission</span>
-            <h2 className="mt-3 text-2xl font-bold text-navy sm:text-3xl">
-              Empowering Every Educator to Navigate AI with Confidence
+        <div className="container">
+          <div className="mb-12 max-w-3xl">
+            <span className="section-label">About AITC</span>
+            <h2 className="section-title">
+              Connecting Educators Worldwide Around Responsible AI
             </h2>
-            <p className="mt-4 text-base leading-8 text-slate-600">
-              Artificial intelligence is reshaping how students learn and how
-              educators teach. Our mission is to bridge the gap between rapid
-              AI innovation and real classroom practice by providing a welcoming,
-              evidence-minded community where educators learn from one another.
+            <p className="section-description">
+              AI Teachers Community (AITC) is a global platform built to help
+              teachers, lecturers, and education leaders understand, evaluate,
+              and apply artificial intelligence thoughtfully.
             </p>
           </div>
 
-          <div className="card p-8 sm:p-10">
-            <span className="section-label text-teal">Our Vision</span>
-            <h2 className="mt-3 text-2xl font-bold text-navy sm:text-3xl">
-              A Global Network Built on Collaboration and Ethics
-            </h2>
-            <p className="mt-4 text-base leading-8 text-slate-600">
-              We envision a connected international community where teachers
-              across regions and disciplines openly share lesson ideas, evaluate
-              AI tools honestly, and shape the future of AI in education
-              responsibly.
-            </p>
+          <div className="grid gap-8 lg:grid-cols-2">
+            <div className="card p-8 sm:p-10">
+              <span className="section-label">Our Mission</span>
+              <h3 className="mt-3 text-2xl font-bold text-navy sm:text-3xl">
+                Empowering Every Educator to Navigate AI with Confidence
+              </h3>
+              <p className="mt-4 text-base leading-8 text-slate-600">
+                Artificial intelligence is reshaping how students learn and how
+                educators teach. Our mission is to bridge the gap between rapid
+                AI innovation and real classroom practice by providing a
+                welcoming, evidence-minded community where educators learn from
+                one another.
+              </p>
+            </div>
+
+            <div className="card p-8 sm:p-10">
+              <span className="section-label text-teal">Our Vision</span>
+              <h3 className="mt-3 text-2xl font-bold text-navy sm:text-3xl">
+                A Global Network Built on Collaboration and Ethics
+              </h3>
+              <p className="mt-4 text-base leading-8 text-slate-600">
+                We envision a connected international community where teachers
+                across regions and disciplines openly share lesson ideas,
+                evaluate AI tools honestly, and shape the future of AI in
+                education responsibly.
+              </p>
+            </div>
           </div>
         </div>
       </section>
