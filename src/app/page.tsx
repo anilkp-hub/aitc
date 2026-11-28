@@ -84,10 +84,14 @@ export default function Home() {
           {/* TOP BANNER: STATEMENT + OFFICIAL DEVELOPER PORTRAIT */}
           <div className="mb-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
             <div className="flex-1">
-              <p className="text-3xl font-extrabold uppercase leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+              {/* <p className="text-3xl font-extrabold uppercase leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
                 Since August with{" "}
                 <span className="text-red-600">No Salary</span>
-              </p>
+              </p> */}
+              {/* <p className="text-3xl font-extrabold uppercase leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+                A I For{" "}
+                <span className="text-blue">Future</span>
+              </p> */}
             </div>
 
             <div className="flex shrink-0 items-center gap-4 self-end rounded-2xl border border-slate-200 border-t-4 border-t-navy bg-white px-5 py-3.5 shadow-md shadow-slate-900/5 lg:self-auto">

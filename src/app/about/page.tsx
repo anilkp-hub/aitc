@@ -82,11 +82,11 @@ const pillars = [
 export default function AboutPage() {
   return (
     <main className="bg-background text-foreground">
-      <PageHeader
+      {/* <PageHeader
         badge="Urgent Concern"
         title="Unpaid Salaries of AI Teachers in Karnataka's Selected Government Schools"
         description="AI Teachers in selected government schools in Karnataka have not received their salaries since August. As a result, they are struggling to meet their daily expenses, while their issues are being intentionally ignored by officials."
-      />
+      /> */}
 
       {/* ABOUT AITC: MISSION & VISION */}
       <section className="section-padding">
