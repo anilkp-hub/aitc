@@ -1,26 +1,221 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
+/* =========================================
+   AITC DESIGN SYSTEM
+========================================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --aitc-navy: #102C4A;
+  --aitc-blue: #2563EB;
+  --aitc-teal: #0F766E;
+  --aitc-background: #F8FAFC;
+  --aitc-foreground: #172033;
+  --aitc-white: #FFFFFF;
+  --aitc-muted: #64748B;
+  --aitc-border: #E2E8F0;
+
+  --aitc-font: "Inter", Arial, Helvetica, sans-serif;
 }
+
+/* Tailwind CSS v4 theme configuration */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: var(--aitc-navy);
+  --color-blue: var(--aitc-blue);
+  --color-teal: var(--aitc-teal);
+  --color-background: var(--aitc-background);
+  --color-foreground: var(--aitc-foreground);
+  --color-muted: var(--aitc-muted);
+  --color-border: var(--aitc-border);
+
+  --font-sans: var(--aitc-font);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: var(--aitc-background);
+  color: var(--aitc-foreground);
+  font-family: var(--aitc-font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #DBEAFE;
+  color: var(--aitc-navy);
+}
+
+/* =========================================
+   LAYOUT UTILITIES
+========================================= */
+
+.container {
+  width: min(100% - 48px, 1240px);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 88px;
+}
+
+/* =========================================
+   SECTION TYPOGRAPHY
+========================================= */
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--aitc-blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-top: 14px;
+  color: var(--aitc-navy);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.section-description {
+  max-width: 640px;
+  margin-top: 16px;
+  color: var(--aitc-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   REUSABLE CARDS
+========================================= */
+
+.card {
+  border: 1px solid var(--aitc-border);
+  border-radius: 16px;
+  background: var(--aitc-white);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #BFDBFE;
+  box-shadow: 0 14px 35px rgb(15 23 42 / 7%);
+}
+
+/* =========================================
+   REUSABLE BUTTONS
+========================================= */
+
+.btn-primary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--aitc-blue);
+  border-radius: 10px;
+  background: var(--aitc-blue);
+  padding: 0 22px;
+  color: var(--aitc-white);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 200ms ease, transform 200ms ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: #1D4ED8;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--aitc-border);
+  border-radius: 10px;
+  background: var(--aitc-white);
+  padding: 0 22px;
+  color: var(--aitc-navy);
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color 200ms ease, background 200ms ease;
+}
+
+.btn-secondary:hover {
+  border-color: #93C5FD;
+  background: #EFF6FF;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 36px, 1240px);
+  }
+
+  .section-padding {
+    padding-block: 64px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
