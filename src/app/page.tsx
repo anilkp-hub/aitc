@@ -81,9 +81,16 @@ export default function Home() {
         <div className="absolute -bottom-40 -left-40 h-[400px] w-[400px] rounded-full bg-teal-100/40 blur-3xl" />
 
         <div className="container relative py-10 lg:py-16">
-          {/* TOP-RIGHT OFFICIAL DEVELOPER PORTRAIT */}
-          <div className="mb-10 flex justify-end">
-            <div className="flex items-center gap-4 rounded-2xl border border-slate-200 border-t-4 border-t-navy bg-white px-5 py-3.5 shadow-md shadow-slate-900/5">
+          {/* TOP BANNER: STATEMENT + OFFICIAL DEVELOPER PORTRAIT */}
+          <div className="mb-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div className="flex-1">
+              <p className="text-3xl font-extrabold uppercase leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+                Since August with{" "}
+                <span className="text-red-600">No Salary</span>
+              </p>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-4 self-end rounded-2xl border border-slate-200 border-t-4 border-t-navy bg-white px-5 py-3.5 shadow-md shadow-slate-900/5 lg:self-auto">
               <div className="text-right">
                 <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-teal">
                   Website Developer
